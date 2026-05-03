@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LASER// Puzzle Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="R">
+  <div id="hud">
+    <span class="htitle">LASER//</span>
+    <div class="hmeta">
+      <span>LV <b id="LN">1</b></span>
+      <span>SHOTS <b id="SN">0</b></span>
+      <span>BOUNCES <b id="BN">0</b></span>
+    </div>
+    <div id="ldots"></div>
+  </div>
+
+  <div id="cw">
+    <canvas id="gc" width="660" height="430"></canvas>
+  </div>
+
+  <div id="ctrl">
+    <label>AIM</label>
+    <input type="range" id="asl" min="-179" max="179" value="-40" step="1">
+    <span id="av">-40°</span>
+    <button class="btn f" id="bf">&#9654; FIRE</button>
+    <button class="btn" id="br">RESET</button>
+    <button class="btn" id="bn" style="display:none">NEXT &rarr;</button>
+    <div id="vol-wrap">
+      <label>VOL</label>
+      <input type="range" id="vsl" min="0" max="100" value="70" step="1">
+      <button class="btn" id="mute">🔊</button>
+    </div>
+  </div>
+
+  <div id="msg" class="h">Click canvas to aim &bull; Ball bounces off everything!</div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #04040a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ── Main wrapper ── */
+#R {
+  background: #08080e;
+  color: #e0e0ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px;
+  border-radius: 16px;
+  border: 0.5px solid #1a1a3a;
+}
+
+/* ── HUD bar ── */
+#hud {
+  width: 100%;
+  max-width: 680px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 14px;
+  background: #0c0c18;
+  border: 0.5px solid #1e1e3a;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.htitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 13px;
+  color: #e8c840;
+  letter-spacing: 3px;
+}
+
+.hmeta {
+  font-size: 11px;
+  color: #556;
+  display: flex;
+  gap: 16px;
+}
+
+.hmeta b {
+  color: #99b;
+}
+
+/* ── Level progress dots ── */
+#ldots {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.ld {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1a1a2e;
+  border: 0.5px solid #2a2a4e;
+}
+
+.ld.done   { background: #e8c840; }
+.ld.active { background: #ff4455; box-shadow: 0 0 6px #ff4455; }
+
+/* ── Canvas container ── */
+#cw {
+  border: 1px solid #1a1e3a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  cursor: crosshair;
+}
+
+/* ── Controls row ── */
+#ctrl {
+  width: 100%;
+  max-width: 680px;
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#ctrl label {
+  font-size: 10px;
+  color: #556;
+  white-space: nowrap;
+  letter-spacing: 1px;
+}
+
+#asl {
+  flex: 1;
+  min-width: 100px;
+}
+
+#av {
+  font-size: 12px;
+  color: #e8c840;
+  min-width: 44px;
+  text-align: right;
+}
+
+/* ── Buttons ── */
+.btn {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  padding: 5px 13px;
+  border: 0.5px solid #2a2a4a;
+  background: #0c0c18;
+  color: #99b;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: all 0.12s;
+}
+
+.btn:hover {
+  background: #14142a;
+  color: #e8c840;
+  border-color: #e8c840;
+}
+
+/* Fire button */
+.btn.f              { border-color: #ff4455; color: #ff6677; }
+.btn.f:hover        { background: #1a0008; color: #ff4455; }
+
+/* ── Volume controls ── */
+#vol-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#vol-wrap label {
+  font-size: 10px;
+  color: #556;
+  letter-spacing: 1px;
+}
+
+#vsl   { width: 70px; }
+#mute  { font-size: 12px; padding: 4px 8px; min-width: 0; }
+
+/* ── Message bar ── */
+#msg {
+  width: 100%;
+  max-width: 680px;
+  text-align: center;
+  font-size: 11px;
+  color: #445;
+  margin-top: 6px;
+  min-height: 18px;
+  letter-spacing: 1px;
+}
+
+#msg.w { color: #00ffaa; font-family: 'Orbitron', sans-serif; font-size: 11px; }
+#msg.m { color: #ff6677; }
+#msg.h { color: #e8c840; }
